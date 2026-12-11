@@ -1,0 +1,28 @@
+{
+  "models": [
+    {
+      "id": "sentiment",
+      "name": "distilbert-base-uncased-finetuned-sst-2-english",
+      "type": "text-classification",
+      "framework": "transformers",
+      "version": "1",
+      "description": "DistilBERT fine-tuned for sentiment analysis (positive/negative)"
+    },
+    {
+      "id": "mobilenet",
+      "name": "mobilenet_v2",
+      "type": "image-classification",
+      "framework": "torchvision",
+      "version": "1",
+      "description": "MobileNetV2 image classification (1000 ImageNet classes)"
+    },
+    {
+      "id": "densenet",
+      "name": "densenet_onnx",
+      "type": "image-classification",
+      "framework": "triton",
+      "version": "1",
+      "description": "DenseNet served through Triton (output tensor fc6_1)"
+    }
+  ]
+}

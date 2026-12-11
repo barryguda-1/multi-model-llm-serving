@@ -1,0 +1,17 @@
+# Dependencies for multi-model-llm-serving
+fastapi
+uvicorn
+pydantic
+numpy
+requests
+
+# torchvision worker
+torch
+torchvision
+pillow
+
+# transformers worker
+transformers
+
+# triton worker — only needed if config/models.json has a "triton" entry
+tritonclient[http]
